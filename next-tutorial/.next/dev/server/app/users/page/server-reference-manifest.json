@@ -1,0 +1,16 @@
+{
+  "node": {
+    "4057c24df8bc4b073171fae13e01d82dbb806baae5": {
+      "workers": {
+        "app/users/page": {
+          "moduleId": "[project]/.next-internal/server/app/users/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/actions/user-actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "searchUsers",
+      "filename": "app/actions/user-actions.ts"
+    }
+  },
+  "edge": {}
+}

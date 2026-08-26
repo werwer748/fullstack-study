@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///Users/gangjungi/Desktop/fullstack/next-tutorial/app/dashboard/[id]/page.tsx"],"sourcesContent":["export default async function DashboardDetailPage({ params, searchParams }) {\n  const par = await params;\n  const serPar = await searchParams;\n  console.log(\"params:: \", par);\n  return (\n    <main>Dashboard Detail!! {par.id} code={serPar.code}</main>\n  )\n}"],"names":["DashboardDetailPage","params","searchParams","par","serPar","console","log","id","code"],"mappings":";;;;;;AAAe,eAAeA,oBAAoB,EAAEC,MAAM,EAAEC,YAAY,EAAE;IACxE,MAAMC,MAAM,MAAMF;IAClB,MAAMG,SAAS,MAAMF;IACrBG,QAAQC,GAAG,CAAC,aAAaH;IACzB,qBACE,8OAAC;;YAAK;YAAoBA,IAAII,EAAE;YAAC;YAAOH,OAAOI,IAAI;;;;;;;AAEvD"}},
+    {"offset": {"line": 44, "column": 0}, "map": {"version":3,"sources":["file:///Users/gangjungi/Desktop/fullstack/next-tutorial/app/favicon.ico.mjs%20(structured%20image%20object)"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 256, height: 256 }\n"],"names":["src","width","height"],"mappings":";;;;AAAA;;uCACe;IAAEA,KAAAA,mIAAG;IAAEC,OAAO;IAAKC,QAAQ;AAAI"}}]
+}
