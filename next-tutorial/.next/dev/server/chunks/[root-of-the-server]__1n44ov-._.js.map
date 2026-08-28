@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 64, "column": 0}, "map": {"version":3,"sources":["file:///Users/gangjungi/Desktop/fullstack/next-tutorial/app/api/users/route.ts"],"sourcesContent":["// 라우트 헨들러~~~\nimport { NextResponse } from \"next/server\";\n\nconst DB = [\n  {id: 1, name: 'Alice'},\n  {id: 2, name: 'John'},\n  {id: 3, name: 'Doe'},\n]\n\nexport async function GET(request: Request) {\n  const searchParams = new URL(request.url).searchParams;\n  \n  return NextResponse.json({\n    users: DB.filter((user) =>\n      user.name.includes(searchParams.get(\"name\") ?? \"\"))\n  })\n}"],"names":["DB","id","name","GET","request","searchParams","URL","url","json","users","filter","user","includes","get"],"mappings":";;;;AAAA,aAAa;AACb;;AAEA,MAAMA,KAAK;IACT;QAACC,IAAI;QAAGC,MAAM;IAAO;IACrB;QAACD,IAAI;QAAGC,MAAM;IAAM;IACpB;QAACD,IAAI;QAAGC,MAAM;IAAK;CACpB;AAEM,eAAeC,IAAIC,OAAgB;IACxC,MAAMC,eAAe,IAAIC,IAAIF,QAAQG,GAAG,EAAEF,YAAY;IAEtD,OAAO,gJAAY,CAACG,IAAI,CAAC;QACvBC,OAAOT,GAAGU,MAAM,CAAC,CAACC,OAChBA,KAAKT,IAAI,CAACU,QAAQ,CAACP,aAAaQ,GAAG,CAAC,WAAW;IACnD;AACF"}}]
-}
