@@ -1,11 +1,12 @@
 'use client';
 
-import { useMutation, useQuery } from "react-query";
+import { useMutation, useQuery, useQueryClient } from "react-query";
 import { createTodo, getTodos } from "@/app/actions/todo-actions";
 import { useState } from "react";
 
 export default function TodosPage() {
   const [todoInput, setTodoInput] = useState('');
+  const queryClient = useQueryClient();
   
   const todosQuery = useQuery({
     // 캐싱시 어떤 키로 관리할지 지정
@@ -27,7 +28,10 @@ export default function TodosPage() {
       // console.log("SUCCESS: New Todo added");
       // console.log(TODOS);
       // 성공시 캐시된 todos를 refetch하여 최신화
-      todosQuery.refetch();
+      // todosQuery.refetch();
+      
+      // invalidatesQueries를 통해 같은 키를 공유하는 모든 쿼리들을 무효화 시켜 refetch하도록 할 수 있음
+      queryClient.invalidateQueries({ queryKey: ['todos'] });
     },
     // 실패시 로직
     onError: (error: any) => {
