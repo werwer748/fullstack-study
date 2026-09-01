@@ -31,3 +31,9 @@ pnpm-debug.log*
 .DS_Store
 .vscode/
 .idea/
+
+# vercel
+.vercel
+
+# next.js typegen
+next-env.d.ts
